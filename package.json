@@ -1,5 +1,6 @@
 {
   "name": "nova",
+  "packageManager": "npm@10.9.4",
   "version": "0.1.0",
   "private": true,
   "scripts": {
